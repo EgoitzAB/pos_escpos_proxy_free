@@ -1,0 +1,14 @@
+# Python básico
+__pycache__/
+*.py[cod]
+
+# IDE/OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Artefactos que no deberían ir al addon
+*.log
+*.swp
+*.swo
